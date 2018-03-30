@@ -79,7 +79,7 @@ request = require(‘request’);
 ```
 Telegram bot configuration variables.
 ```
-const botKey = “110201543:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw”,
+const botKey = “XXXXXXXXX:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX”,
 bot = new Telegraf(botKey),
 telegram = new Telegram(botKey);
 ```
