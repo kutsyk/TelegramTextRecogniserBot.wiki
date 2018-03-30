@@ -92,7 +92,7 @@ And `azureCongitiveServiceKey` you should take from keys of your service.
 
 ![](https://cdn-images-1.medium.com/max/1000/0*U0pz-rqaCRhA_6li.)
 
-We pass parameter to the service through url language=unk to be able to detect any language.
+We pass parameter to the service through url `language=unk` to be able to detect any language.
 ```
 const azureCongitiveServiceKey = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
    uriBase = "https://northeurope.api.cognitive.microsoft.com/vision/v1.0/ocr?language=unk",
