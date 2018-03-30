@@ -11,8 +11,8 @@ We will create Telegram Bot that is able to recognize text using OCR(Optical cha
 First of all, we need register our telegram bot, for this, we will use Bot that is called [BotFather](https://telegram.me/botfather).
 Use the **/newbot** command to create a new bot. The BotFather will ask you for a name and username, then generate an authorization token for your new bot.
 
-The **Username **is a short name, to be used in mentions and telegram.me links. Usernames are 5-32 characters long and are case-insensitive, but may only include Latin characters, numbers, and underscores. Your bot's username must end with ‘bot’, e.g. `tetris_bot` or `TetrisBot`.
-The **token **is a string along the lines of `110201543:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw` that is required to authorize the bot and send requests to the [Bot API](https://core.telegram.org/bots/api).
+The **Username** is a short name, to be used in mentions and telegram.me links. Usernames are 5-32 characters long and are case-insensitive, but may only include Latin characters, numbers, and underscores. Your bot's username must end with ‘bot’, e.g. `tetris_bot` or `TetrisBot`.
+The **token** is a string along the lines of `XXXXXXXXX:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` that is required to authorize the bot and send requests to the [Bot API](https://core.telegram.org/bots/api).
 
 ## Creating a new computer vision service
 
